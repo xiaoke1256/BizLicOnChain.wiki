@@ -14,4 +14,6 @@ var keyObject = keythereum.importFromFile(address, datadir);
 var privateKey = keythereum.recover(password, keyObject);
 console.log(privateKey.toString('hex'));
 ```
+把上述内容保存为一个js文件，运行文件 node test.js 就可以在命令行中看到hex的输出了
+
 https://blog.csdn.net/northeastsqure/article/details/79476831
