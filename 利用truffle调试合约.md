@@ -1,1 +1,1 @@
-Hi
+需要打开3个命令行工具：一个运行testrpc；一个运行truffle debug；一个运行truffle console。在truffle console中执行合约，获取 transaction hash。然后到truffle debug中执行命令`truffle debug <transaction hash>`。
